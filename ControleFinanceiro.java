@@ -58,7 +58,20 @@ public class ControleFinanceiro {
                     double valorDespesa = scanner.nextDouble();
                     scanner.nextLine(); // Limpa o ENTER do teclado
 
-                    
+                    if (valorDespesa <= 0) {
+                        System.out.println("Falha na operação! Valor de Despesa menor que 1");
+
+                    } else if (valorDespesa > saldo) {
+                        System.out.println("Falha na operação! Saldo insuficiente");
+
+                    } else {
+                        saldo -= valorDespesa;
+                        totalDespesas += valorDespesa;
+                        historicoDespesas = historicoDespesas + " - " + nomeDespesa + ": R$ " + valorDespesa + "\n";
+                        System.out.println("Operação bem-sucedida!");
+
+                    }
+
                     break;
 
                  case 3:
