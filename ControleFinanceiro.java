@@ -83,11 +83,14 @@ public class ControleFinanceiro {
                     scanner.nextLine(); // Limpa o ENTER do teclado
 
                     if (valorMeta <= 0) {
-                        System.out.println("Erro! O valor da meta deve ser maior que zero.");
+                        System.out.println("Falha na operação! O valor da menor que 1");
+
                     } else {
                         objetivoMeta = valorMeta;
-                        System.out.println("Meta '" + nomeMeta + "' configurada com sucesso!");
+                        System.out.println("Meta '" + nomeMeta + "' alterada!");
+
                     }
+                    
                     break;
 
                 case 4:
