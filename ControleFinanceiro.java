@@ -95,26 +95,30 @@ public class ControleFinanceiro {
 
                 case 4:
                     if (objetivoMeta <= 0) {
-                        System.out.println("Erro: Configure uma meta primeiro (opção 3).");
+                        System.out.println("Falha na operação!");
+
                     } else {
                         System.out.print("Valor para guardar na meta: R$ ");
                         double valorGuardar = scanner.nextDouble();
                         scanner.nextLine(); // Limpa o ENTER do teclado
 
                         if (valorGuardar <= 0) {
-                            System.out.println("Erro! O valor para guardar deve ser maior que zero.");
+                            System.out.println("Falha na operação! O valor é menor que 1");
+
                         } else if (valorGuardar > saldo) {
-                            System.out.println("Erro! Saldo insuficiente.");
+                            System.out.println("Falha na operação! saldo insuficiente");
+
                         } else {
                             saldo -= valorGuardar;
                             guardadoMeta += valorGuardar;
-                            System.out.println("R$ " + valorGuardar + " guardados na meta!");
+                            System.out.println("Valor gurdado na meta.");
 
                             if (guardadoMeta >= objetivoMeta) {
-                                System.out.println("Parabéns! Você atingiu o objetivo da sua meta!");
+                                System.out.println("Você atingiu a meta!");
                             }
                         }
                     }
+
                     break;
 
                 case 5:
