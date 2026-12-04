@@ -132,9 +132,9 @@ public class ControleFinanceiro {
                         progresso = (guardadoMeta / objetivoMeta) * 100;
                     }
 
-                    String status = "Em andamento";
+                    String status = "Processando";
                     if (objetivoMeta > 0 && guardadoMeta >= objetivoMeta) {
-                        status = "Concluída!";
+                        status = "Operação bem-sucedida!";
                     }
 
                     System.out.println("\n==========================================");
